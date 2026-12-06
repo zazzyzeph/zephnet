@@ -1,5 +1,5 @@
 ---
-title: "Philly Homebrew Website Club 14 Recap"
+title: "Philly Homebrew Website Club 15 Recap"
 type: "entry"
 date: 2026-11-10T10:53:05-04:00
 featured_image: "https://media.zephnet.biz/phillyhwc14.jpg"
@@ -33,7 +33,7 @@ Notes are archived at https://indieweb.org/events/2026-11-08-hwc-philly
 - .rocks family of indieweb-spec checkers
   - https://webmention.rocks/
   - https://micropub.rocks/
-  - https://microsub.rocks/m
+  - https://microsub.rocks/
 - css-tricks.com is **back**. and they're accepting article pitches
 - Favicons!
   - these are the image representations of your site in the tab bar
