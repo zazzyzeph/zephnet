@@ -9,7 +9,7 @@ tags: ["phillyhwc", "event", "iffy books", "indieweb", "homebrew website club", 
 
 Thanks for coming to Philly HWC 13! T'was a great time :)
 
-Notes are archived at https://indieweb.org/events/2026-07-11-hwc-philly
+Notes are archived at https://indieweb.org/events/2026-09-06-hwc-philly
 
 == Participants ==
 - Zephyr https://zephnet.biz
